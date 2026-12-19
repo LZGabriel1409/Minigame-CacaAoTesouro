@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #101326;
+    color: white;
+    font-family: system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game {
+    width: 100%;
+    max-width: 620px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 34px;
+    margin: 0 0 5px;
+    color: #ffd166;
+}
+
+.subtitle {
+    color: #aab0cc;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    background: #222743;
+    border: 1px solid #343d64;
+    border-radius: 12px;
+    padding: 10px 16px;
+    min-width: 90px;
+}
+
+.stat em {
+    display: block;
+    color: #aab0cc;
+}
+
+.stat b {
+    font-size: 20px;
+}
+
+.board-wrap {
+    position: relative;
+    background: #222743;
+    padding: 10px;
+    border-radius: 16px;
+    border: 2px solid #414b77;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    image-rendering: pixelated;
+}
+
+.overlay {
+    position: absolute;
+    inset: 10px;
+    border-radius: 8px;
+    background: #101326eF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.overlay h2 {
+    font-size: 30px;
+    color: #ffd166;
+    margin: 0 0 10px;
+}
+
+.overlay p {
+    color: #d2d6eb;
+    line-height: 1.6;
+}
+
+button {
+    border: 0;
+    border-radius: 12px;
+    padding: 13px 24px;
+    background: #ffd166;
+    color: #25223a;
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(3, 58px);
+    justify-content: center;
+    gap: 8px;
+    margin: 18px auto 10px;
+}
+
+.controls button {
+    padding: 12px 0;
+    background: #30395e;
+    color: white;
+    font-size: 22px;
+    touch-action: none;
+}
+
+.controls button:active {
+    background: #596aa6;
+}
+
+.help {
+    color: #aab0cc;
+    font-size: 13px;
+}
