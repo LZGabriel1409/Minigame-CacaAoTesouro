@@ -1,1 +1,1 @@
-#MiniGame de Caça ao Tesouro
+MiniGame de Caça ao Tesouro
