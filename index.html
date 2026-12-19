@@ -1,42 +1,43 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caça ao Tesouro</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caça ao Tesouro</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="game">
-        <h1>💎 CAÇA AO TESOURO</h1>
-        <div class="subtitle">Uma aventura em busca de riquezas!</div>
+<div class="game">
+  <h1>💎 CAÇA AO TESOURO</h1>
+  <div class="subtitle">Uma aventura em busca de riquezas!</div>
 
-        <div class="stats">
-            <div class="stat"><em>⭐ Pontos</em><b id="score">0</b></div>
-            <div class="stat"><em>❤️ Vidas</em><b id="lives">3</b></div>
-            <div class="stat"><em>🗺️ Fase</em><b id="level">1</b></div>
-            <div class="stat"><em>🏆 Recorde</em><b id="record">0</b></div>
-        </div>
+  <div class="stats">
+    <div class="stat"><small>⭐ Pontos</small><strong id="score">0</strong></div>
+    <div class="stat"><small>❤️ Vidas</small><strong id="lives">3</strong></div>
+    <div class="stat"><small>🗺️ Fase</small><strong id="level">1</strong></div>
+    <div class="stat"><small>🏆 Recorde</small><strong id="record">0</strong></div>
+  </div>
 
-        <div class="board-wrap">
-            <canvas id="game" width="520" height="360"></canvas>
-            <div class="overlay" id="overlay">
-                <h2>💎 A aventura começa!</h2>
-                <p>Explore a masmorra, pegue todos os diamantes e fuja dos monstros!</p>
-                <p>Use as setas ou WASD para se movimentar.</p>
-                <button onclick="startGame()">JOGAR AGORA</button>
-            </div>
-        </div>
-
-        <div class="constrols">
-            <span></span><button onclick="move(0,-1)">⬆️</button><span></span>
-            <button onclick="move(-1,0)">⬅️</button>
-            <button onclick="move(0,1)">⬇️</button>
-            <button onclick="move(1,0)">➡️</button>
-        </div>
-        <div class="help">Use as setas ou WASD no teclado. No celular, use os botões.</div>
+  <div class="board-wrap">
+    <canvas id="game" width="520" height="360"></canvas>
+    <div class="overlay" id="overlay">
+      <h2>💎 A aventura começa!</h2>
+      <p>Explore a masmorra, pegue todas as moedas e fuja dos monstros!</p>
+      <p>Use as setas ou WASD para se movimentar.</p>
+      <button onclick="startGame()">JOGAR AGORA</button>
     </div>
+  </div>
 
-    <script src="script.js"></script>
+  <div class="controls">
+    <span></span><button onclick="move(0,-1)">⬆️</button><span></span>
+    <button onclick="move(-1,0)">⬅️</button>
+    <button onclick="move(0,1)">⬇️</button>
+    <button onclick="move(1,0)">➡️</button>
+  </div>
+  <div class="help">Use as setas ou WASD no teclado. No celular, use os botões.</div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
